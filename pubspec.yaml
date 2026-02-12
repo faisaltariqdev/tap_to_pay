@@ -1,0 +1,47 @@
+name: tap_to_pay
+description: A Flutter Tap to Pay application using GetX state management
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  get: ^4.6.6
+  get_storage: ^2.1.1
+  
+  # NFC Integration
+  nfc_manager: ^4.0.0
+  
+  # HTTP & Networking
+  http: ^1.1.0
+  
+  # UI & Animations
+  lottie: ^2.7.0
+  
+  # Payment Processing
+  flutter_stripe: ^10.2.0
+  
+  # Utilities
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  get_cli: ^1.8.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/lottie/
